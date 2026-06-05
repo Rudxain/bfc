@@ -1,0 +1,7 @@
+#!/bin/sh
+
+# not quite POSIX
+cc main.c -o bfc -O2
+
+# recommended
+#{clang,gcc} main.c -o bfc -Wall -Wpedantic -O3
